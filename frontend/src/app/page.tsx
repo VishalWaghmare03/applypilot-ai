@@ -184,7 +184,7 @@ export default function Home() {
       <main className="auth-screen">
         <section className="auth-panel">
           <div>
-            <p className="eyebrow">P_App</p>
+            <p className="eyebrow">ApplyPilot AI</p>
             <h1>Job Application Command Center</h1>
             <p className="subtle">
               AI matching, tailored resumes, portal credentials, and application tracking in
@@ -242,7 +242,7 @@ export default function Home() {
     <main className="app-shell">
       <header className="topbar">
         <div>
-          <p className="eyebrow">P_App</p>
+          <p className="eyebrow">ApplyPilot AI</p>
           <h1>{user?.full_name || user?.email || "Workspace"}</h1>
         </div>
         <div className="toolbar">

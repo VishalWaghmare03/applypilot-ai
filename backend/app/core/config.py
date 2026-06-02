@@ -13,7 +13,7 @@ class Settings(BaseSettings):
     )
 
     # App
-    APP_NAME: str = "P_App"
+    APP_NAME: str = "ApplyPilot AI"
     ENVIRONMENT: str = "development"
     API_V1_PREFIX: str = "/api/v1"
     BACKEND_CORS_ORIGINS: str = "http://localhost:3000"

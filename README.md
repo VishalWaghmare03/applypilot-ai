@@ -1,4 +1,4 @@
-# P_App
+# ApplyPilot AI
 
 AI-powered job discovery, scoring, and one-click application preparation for experienced AI engineers.
 

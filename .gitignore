@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-error.log*
+
+# Env & secrets
+.env
+.env.local
+*.pem
+*.key
+secrets/
+
+# Data / storage (keep dirs, ignore contents)
+storage/resumes/*
+storage/generated/*
+!storage/resumes/.gitkeep
+!storage/generated/.gitkeep
+chroma_data/
+postgres_data/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+logs/
